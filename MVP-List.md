@@ -4,7 +4,7 @@ AirGOT, a Airbnb clone, is an application that allows you to find places to stay
 
 ## MVP List 
 
-###  Hosting on Heroku (12/9/2019)
+### Hosting on Heroku (12/9/2019)
 
 ### New account creation, login, and guest/demo login (12/9/2019 2 days)
       * User can create an account
@@ -31,3 +31,5 @@ AirGOT, a Airbnb clone, is an application that allows you to find places to stay
      * Users can see reviews for spots that they are interested in
      * Hosts can see reviews for users that are interested in staying at the location
      * Users and hosts can sort by reviews and make actions based on certain review levels
+
+### Production README
