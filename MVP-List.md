@@ -1,6 +1,6 @@
 ### Description
 
-AirGOT, a Airbnb clone, is an application that allows you to find places to stay all around Westeros. From the icy peaks beyond the wall to the high end resorts in Kings Landing there is a place to stay for everyone.
+AirGoT, a Airbnb clone, is an application that allows you to find places to stay all around Westeros. From the icy peaks beyond the wall to the high end resorts in Kings Landing there is a place to stay for everyone.
 
 ## MVP List 
 
