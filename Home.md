@@ -1,4 +1,4 @@
-Welcome to the AirGOT wiki!
+Welcome to the AirGoT wiki!
 
 ## AirGoT Design Documents
 
