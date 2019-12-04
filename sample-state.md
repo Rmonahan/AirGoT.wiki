@@ -12,7 +12,8 @@
           3: {
             id: 3,
             username: Mitallock,
-          },
+          }
+        },
         spots: {
           10: {
             id: 10,
@@ -43,6 +44,7 @@
             number_of_bedrooms: 12
             number_of_beds: 15
             number_of_bathrooms: 8
+           }
         },
         bookings: {
           33: {
