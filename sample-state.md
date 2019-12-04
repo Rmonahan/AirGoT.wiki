@@ -1,6 +1,6 @@
     {
-      entities:
-        users: {
+      entities: {
+         users: {
           1: {
             id: 1,
             username: Vallorrous91, 
@@ -61,8 +61,8 @@
             endDate: 2/15/2020
             price: 800
           }
-      },
-      reviews: {
+       },
+       reviews: {
         57: {
           id: 57,
           userID: 3,
