@@ -44,7 +44,7 @@
             number_of_beds: 15
             number_of_bathrooms: 8
         },
-        Bookings: {
+        bookings: {
           33: {
             id: 33,
             userId: 1,
@@ -62,7 +62,7 @@
             price: 800
           }
       },
-      Reviews: {
+      reviews: {
         57: {
           id: 57,
           userID: 3,
