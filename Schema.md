@@ -26,6 +26,8 @@
 |description | string | not null|
 |photos| string |
 |available_dates| string|
+|allegiance| string | not null
+|danger rating| integer | not null
 | house_type | string | not null|
 | max_occupants | integer | not null|
 | price | integer | not null|
