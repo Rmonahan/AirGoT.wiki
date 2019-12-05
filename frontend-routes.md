@@ -18,14 +18,14 @@ Frontend Routes
   * /signup
      * CreateUserForm
 
-  * /spots
-     * SpotIndex
-        * SpotIndexItem
-
   * /users/:userId
      * ProfileComponent
      * BookingsIndex
         * BookingsIndexItem
+
+  * /spots
+     * SpotIndex
+        * SpotIndexItem
 
   * /spots/new
      * SpotForm
@@ -33,10 +33,10 @@ Frontend Routes
   * /spots/spotId
      * SpotShow
 
-  * /bookings/bookingsId
-     * BookingShow
-
   * /spots/spotId/edit
       * SpotForm 
+
+  * /bookings/bookingsId
+     * BookingShow
 
 
