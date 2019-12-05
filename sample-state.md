@@ -3,47 +3,51 @@
          users: {
           1: {
             id: 1,
-            username: Vallorrous91, 
+            username: JohnSnow, 
           },
           2: {
             id: 2,
-            username: Eavereas,
+            username: NedStark,
           },
           3: {
             id: 3,
-            username: Mitallock,
+            username: JamieLannister,
           }
         },
         spots: {
           10: {
             id: 10,
             owner_id: 1,
-            address: 48  Kincheloe Road,
+            address: 48  Eastern Road,
             zipcode: 43210,
             title: Great house,
-            photos: house.jpg
+            allegiance: House Stark,
+            danger_rating: 3,
+            photos: house.jpg,
             available_dates: 1/2/2020 - 1/10/2020
             house_type: condo
             max_occupants: 5
             price: 144
             number_of_bedrooms: 4
-            number_of_beds: 5
-            number_of_bathrooms: 2
+            number_of_beds: 5,
+            number_of_bathrooms: 2,
           },
           22: {
             id: 22,
             owner_id: 2,
-            address: 20 Knoxville Road,
+            address: 20 Kings Road,
             zipcode: 21540,
             title: Best house ever,
-            photos: couch.jpg
-            available_dates: 2/10/2020 - 2/15/2020, 3/5/2020 - 3/08/2020
-            house_type: mansion
-            max_occupants: 15
-            price: 800
-            number_of_bedrooms: 12
-            number_of_beds: 15
-            number_of_bathrooms: 8
+            allegiance: House Lannister,
+            danger_rating: 1,
+            photos: couch.jpg,
+            available_dates: 2/10/2020 - 2/15/2020, 3/5/2020 - 3/08/2020,
+            house_type: mansion,
+            max_occupants: 15,
+            price: 800,
+            number_of_bedrooms: 12,
+            number_of_beds: 15,
+            number_of_bathrooms: 8,
            }
         },
         bookings: {
@@ -59,8 +63,8 @@
             id: 44,
             userId: 2,
             spotId: 22,
-            startDate: 2/10/2020
-            endDate: 2/15/2020
+            startDate: 2/10/2020,
+            endDate: 2/15/2020,
             price: 800
           }
        },
@@ -70,8 +74,8 @@
           userID: 3,
           spotID: 10,
           hostID: 1,
-          title: Great place to stay!
-          description: Had a great time here and host was great!
+          title: Great place to stay!,
+          description: Had a great time here and host was great!,
           rating: 5
         },
         67: {
@@ -79,9 +83,9 @@
           userID: 3,
           spotID: 22,
           hostID: 2,
-          title: Overpriced "mansion"!
+          title: Overpriced "mansion"!,
           description: Called a mansion and the place is definitely big but no upkeep at all. Some of the rooms had 
-          no power!
+          no power!,
           rating: 2
         }
       },
