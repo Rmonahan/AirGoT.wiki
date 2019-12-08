@@ -19,7 +19,6 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| owner_id | integer | not null, index, foreign key|
 | lat| float| not null|
 |lng| float| not null|
 | address | string | not null|
