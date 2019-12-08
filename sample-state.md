@@ -30,6 +30,7 @@
           10: {
             id: 10,
             booking_ids: [33],
+            review_ids: [57],
             lat: 54.334521,
             long: 120.22304,
             address: 48  Eastern Road,
@@ -49,6 +50,7 @@
           22: {
             id: 22,
             booking_ids: [44],
+            review_ids: [67],
             lat: 70.334521,
             long: -100.22304,
             address: 20 Kings Road,
