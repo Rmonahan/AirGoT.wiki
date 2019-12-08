@@ -67,6 +67,7 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+| spot_id| integer| not null, foreign key, index|
 | image_file_path | string | not_null |
 
 ### Reviews
