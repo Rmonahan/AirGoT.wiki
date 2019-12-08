@@ -4,19 +4,29 @@
           1: {
             id: 1,
             username: JohnSnow, 
+            first_name: John,
+            last_name: Snow,
+            booking_ids: [33]
           },
           2: {
             id: 2,
             username: NedStark,
+            first_name: Ned,
+            last_name: Stark,
+            booking_ids: [44]
           },
           3: {
             id: 3,
             username: JamieLannister,
+            first_name: Jamie,
+            last_name: Lannister,
+            booking_ids: []
           }
         },
         spots: {
           10: {
             id: 10,
+            booking_ids: [33]
             owner_id: 1,
             address: 48  Eastern Road,
             zipcode: 43210,
@@ -34,7 +44,7 @@
           },
           22: {
             id: 22,
-            owner_id: 2,
+            booking_ids: [44]
             address: 20 Kings Road,
             zipcode: 21540,
             title: Best house ever,
@@ -68,12 +78,20 @@
             price: 800
           }
        },
+       photos: {
+        102: {
+          file_path_name: /couch.jpg,
+          spot_id: 10
+        },
+        210: {
+          file_path_name: /castle.jpg,
+          spot_id: 10
+        },
        reviews: {
         57: {
           id: 57,
           userID: 3,
           spotID: 10,
-          hostID: 1,
           title: Great place to stay!,
           description: Had a great time here and host was great!,
           rating: 5
@@ -82,10 +100,9 @@
           id: 67,
           userID: 3,
           spotID: 22,
-          hostID: 2,
           title: Overpriced "mansion"!,
-          description: Called a mansion and the place is definitely big but no upkeep at all. Some of the rooms had 
-          no power!,
+          description: Called a mansion and the place is definitely big but no upkeep at all. Some of the rooms 
+ had no power!,
           rating: 2
         }
       },
