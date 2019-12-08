@@ -1,42 +1,42 @@
 # Frontend Routes
 
 Components
-  * Root
-    *  App
-       * NavBar
-       * (main component goes here)
-       * Footer
+  * `Root`
+    *  `App`
+       * `NavBar`
+       * `(main component goes here)`
+       * `Footer`
 
 
 Frontend Routes
   * /
-     * Homepage
+     * `Homepage`
 
   * /login
-     * SessionForm
+     * `SessionForm`
 
   * /signup
-     * CreateUserForm
+     * `CreateUserForm`
 
   * /users/:userId
-     * ProfileComponent
-     * BookingsIndex
-        * BookingsIndexItem
+     * `ProfileComponent`
+     * `BookingsIndex`
+        * `BookingsIndexItem`
 
   * /spots
-     * SpotIndex
-        * SpotIndexItem
+     * `SpotIndex`
+        * `SpotIndexItem`
 
   * /spots/new
-     * SpotForm
+     * `SpotForm`
 
   * /spots/spotId
-     * SpotShow
+     * `SpotShow`
 
   * /spots/spotId/edit
-      * SpotForm 
+      * `SpotForm` 
 
   * /bookings/bookingsId
-     * BookingShow
+     * `BookingShow`
 
 
