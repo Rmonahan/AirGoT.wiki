@@ -5,6 +5,8 @@
 | column name | data type | details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+|first_name| string | not null|
+|last_name| string| not null|
 | username | string | not null, index, unique|
 | email | string | not null, unique|
 | password_digest | string | not null |
@@ -18,14 +20,14 @@
 | --- | --- | --- |
 | id | integer | not null, primary key |
 | owner_id | integer | not null, index, foreign key|
+| lat| float| not null|
+|lng| float| not null|
 | address | string | not null|
 | city | string | not null|
 | state | string | not null|
 | zip_code| integer| not null|
 |title| string| not null |
 |description | string | not null|
-|photos| string |
-|available_dates| string|
 |allegiance| string | not null
 |danger rating| integer | not null
 | house_type | string | not null|
@@ -36,7 +38,6 @@
 | number_of_bathrooms| integer | not null|
 | square_foot | integer | not null|
 | full_house | boolean | not null |
-| additional_amenity_ids | integer | 
 |created_at | datetime| not null |
 |updated_at | datetime| not null |
 
@@ -58,9 +59,15 @@
 | spot_id | integer | not null, index, foreign key |
 | start_date | date | not null|
 | end_date | date | not null|
-| price | integer | not null|
 |created_at | datetime| not null |
 |updated_at | datetime| not null |
+
+### Photos
+
+| column name | data type | details |
+| --- | --- | --- |
+| id | integer | not null, primary key |
+| image_file_path | string | not_null |
 
 ### Reviews
 
@@ -69,7 +76,6 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, index, foreign key |
 | spot_id | integer | not null, foreign key |
-| host_id | integer | not null, index, foreign key |
 | title | string |
 | description | string | 
 | rating | integer | not null|
