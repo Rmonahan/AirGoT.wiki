@@ -11,6 +11,7 @@ Components
 Frontend Routes
   * /
      * `Homepage`
+         * MapComponent
 
   * /login
      * `SessionForm`
@@ -32,9 +33,12 @@ Frontend Routes
 
   * /spots/spotId
      * `SpotShow`
+       * `ReviewsIndex`
+          * `ReviewsIndexItem`
+       * `MapComponent`
 
   * /spots/spotId/edit
-      * `SpotForm` 
+      * `SpotForm`
 
   * /bookings/bookingsId
      * `BookingShow`
