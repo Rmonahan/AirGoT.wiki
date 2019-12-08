@@ -6,28 +6,30 @@
             username: JohnSnow, 
             first_name: John,
             last_name: Snow,
-            booking_ids: [33]
+            booking_ids: [33],
+            review_ids: []
           },
           2: {
             id: 2,
             username: NedStark,
             first_name: Ned,
             last_name: Stark,
-            booking_ids: [44]
+            booking_ids: [44],
+            review_ids: []
           },
           3: {
             id: 3,
             username: JamieLannister,
             first_name: Jamie,
             last_name: Lannister,
-            booking_ids: []
+            booking_ids: [],
+            review_ids: [57,67]
           }
         },
         spots: {
           10: {
             id: 10,
             booking_ids: [33]
-            owner_id: 1,
             address: 48  Eastern Road,
             zipcode: 43210,
             title: Great house,
