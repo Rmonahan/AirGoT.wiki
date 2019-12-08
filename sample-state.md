@@ -29,7 +29,9 @@
         spots: {
           10: {
             id: 10,
-            booking_ids: [33]
+            booking_ids: [33],
+            lat: 54.334521,
+            long: 120.22304,
             address: 48  Eastern Road,
             zipcode: 43210,
             title: Great house,
@@ -46,7 +48,9 @@
           },
           22: {
             id: 22,
-            booking_ids: [44]
+            booking_ids: [44],
+            lat: 70.334521,
+            long: -100.22304,
             address: 20 Kings Road,
             zipcode: 21540,
             title: Best house ever,
