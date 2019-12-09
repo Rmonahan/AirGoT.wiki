@@ -11,7 +11,7 @@ Components
 Frontend Routes
   * /
      * `Homepage`
-         * MapComponent
+         * SearchComponent
 
   * /login
      * `SessionForm`
@@ -26,6 +26,8 @@ Frontend Routes
 
   * /spots
      * `SpotIndex`
+        * SearchComponent
+        * MapComponent
         * `SpotIndexItem`
 
   * /spots/new
