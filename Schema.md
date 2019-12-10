@@ -7,7 +7,6 @@
 | id | integer | not null, primary key |
 |first_name| string | not null|
 |last_name| string| not null|
-| username | string | not null, index, unique|
 | email | string | not null, unique|
 | password_digest | string | not null |
 |session_token |string |not null, unique |
