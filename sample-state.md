@@ -4,33 +4,33 @@
           1: {
             id: 1,
             username: JohnSnow, 
-            first_name: John,
-            last_name: Snow,
-            booking_ids: [33],
-            review_ids: []
+            firstName: John,
+            lastName: Snow,
+            bookingIds: [33],
+            reviewIds: []
           },
           2: {
             id: 2,
             username: NedStark,
-            first_name: Ned,
-            last_name: Stark,
-            booking_ids: [44],
-            review_ids: []
+            firstName: Ned,
+            lastName: Stark,
+            bookingIds: [44],
+            reviewIds: []
           },
           3: {
             id: 3,
             username: JamieLannister,
-            first_name: Jamie,
-            last_name: Lannister,
-            booking_ids: [],
-            review_ids: [57,67]
+            firstName: Jamie,
+            lastName: Lannister,
+            bookingIds: [],
+            reviewIds: [57,67]
           }
         },
         spots: {
           10: {
             id: 10,
-            booking_ids: [33],
-            review_ids: [57],
+            bookingIds: [33],
+            reviewIds: [57],
             lat: 54.334521,
             long: 120.22304,
             address: 48  Eastern Road,
@@ -39,18 +39,18 @@
             allegiance: House Stark,
             danger_rating: 3,
             photos: house.jpg,
-            available_dates: 1/2/2020 - 1/10/2020
+            availableDates: 1/2/2020 - 1/10/2020
             house_type: condo
             max_occupants: 5
             price: 144
-            number_of_bedrooms: 4
-            number_of_beds: 5,
-            number_of_bathrooms: 2,
+            numberOfBedrooms: 4
+            numberOfBeds: 5,
+            numberOfBathrooms: 2,
           },
           22: {
             id: 22,
-            booking_ids: [44],
-            review_ids: [67],
+            bookingIds: [44],
+            reviewIds: [67],
             lat: 70.334521,
             long: -100.22304,
             address: 20 Kings Road,
@@ -59,13 +59,13 @@
             allegiance: House Lannister,
             danger_rating: 1,
             photos: couch.jpg,
-            available_dates: 2/10/2020 - 2/15/2020, 3/5/2020 - 3/08/2020,
-            house_type: mansion,
-            max_occupants: 15,
+            availableDates: 2/10/2020 - 2/15/2020, 3/5/2020 - 3/08/2020,
+            houseType: mansion,
+            maxOccupants: 15,
             price: 800,
-            number_of_bedrooms: 12,
-            number_of_beds: 15,
-            number_of_bathrooms: 8,
+            numberOfBedrooms: 12,
+            numberOfBeds: 15,
+            numberOfBathrooms: 8,
            }
         },
         bookings: {
@@ -88,12 +88,12 @@
        },
        photos: {
         102: {
-          file_path_name: /couch.jpg,
-          spot_id: 10
+          imagePath: /couch.jpg,
+          spotId: 10
         },
         210: {
-          file_path_name: /castle.jpg,
-          spot_id: 10
+          imagePath: /castle.jpg,
+          spotId: 10
         },
        reviews: {
         57: {
