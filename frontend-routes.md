@@ -11,7 +11,10 @@ Components
 Frontend Routes
   * /
      * `Homepage`
-         * SearchComponent
+         * `SearchComponent`
+         * `SpotsAroundTheWorldComponent`
+             * `SpotsAroundTheWorldItem`
+         * `TopSpotsComponent`
 
   * /login
      * `SessionForm`
@@ -26,8 +29,7 @@ Frontend Routes
 
   * /spots
      * `SpotIndex`
-        * SearchComponent
-        * MapComponent
+        * `MapComponent`
         * `SpotIndexItem`
 
   * /spots/new
@@ -35,6 +37,14 @@ Frontend Routes
 
   * /spots/:spotId
      * `SpotShow`
+       * 'PhotosIndex'
+          * 'PhotosItem'
+       * BookingForm
+       * 'SpotDescriptionIndex'
+          * DescriptionComponent
+              * AmenitiesIndex
+                  * AmenitiesItem
+          * 'CalendarComponent'
        * `ReviewsIndex`
           * `ReviewsIndexItem`
        * `MapComponent`
