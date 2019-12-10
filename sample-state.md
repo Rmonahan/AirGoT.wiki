@@ -3,7 +3,7 @@
          users: {
           1: {
             id: 1,
-            username: JohnSnow, 
+            email: JohnSnow@starks.com, 
             firstName: John,
             lastName: Snow,
             bookingIds: [33],
@@ -11,7 +11,7 @@
           },
           2: {
             id: 2,
-            username: NedStark,
+            email: NedStark@starks.com,
             firstName: Ned,
             lastName: Stark,
             bookingIds: [44],
@@ -19,7 +19,7 @@
           },
           3: {
             id: 3,
-            username: JamieLannister,
+            email: JamieLannister@lannisters.com,
             firstName: Jamie,
             lastName: Lannister,
             bookingIds: [],
