@@ -33,16 +33,16 @@ Frontend Routes
   * /spots/new
      * `SpotForm`
 
-  * /spots/spotId
+  * /spots/:spotId
      * `SpotShow`
        * `ReviewsIndex`
           * `ReviewsIndexItem`
        * `MapComponent`
 
-  * /spots/spotId/edit
+  * /spots/:spotId/edit
       * `SpotForm`
 
-  * /bookings/bookingsId
+  * /bookings/:bookingsId
      * `BookingShow`
 
 
