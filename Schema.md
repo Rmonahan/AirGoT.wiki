@@ -28,7 +28,7 @@
 |title| string| not null |
 |description | string | not null|
 |allegiance| string | not null
-|danger rating| integer | not null
+|danger_rating| integer | not null
 | house_type | string | not null|
 | max_occupants | integer | not null|
 | price | integer | not null|
@@ -36,7 +36,6 @@
 | number_of_beds | integer | not null|
 | number_of_bathrooms| integer | not null|
 | square_foot | integer | not null|
-| full_house | boolean | not null |
 |created_at | datetime| not null |
 |updated_at | datetime| not null |
 
